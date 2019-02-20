@@ -3,7 +3,7 @@
 ## day wensday
 ### Location: 
 sdu 
-### Prep:
+### preparations:
 None
 ### resume:
 -initial planners
