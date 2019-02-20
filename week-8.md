@@ -1,5 +1,3 @@
-# WEEK 8
-
 ## day wensday
 ### Location: 
 sdu 
