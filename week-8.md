@@ -1,7 +1,7 @@
 ## day wensday
 ### Location: 
-sdu 
+- SDU
 ### preparations:
-None
+- None
 ### resume:
--initial planners
+- Initial planners
