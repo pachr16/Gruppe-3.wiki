@@ -1,4 +1,4 @@
-## day wensday
+## DAY: wensday
 ### Location: 
 - SDU
 ### preparations:
