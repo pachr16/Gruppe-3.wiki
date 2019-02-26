@@ -5,7 +5,7 @@
 - None
 ### resume:
 **- Initial planners**
-- Game type: Simulation & Tower Defends
+- Game type: Simulation & Tower Defence
 ### Links:
 **- Project Foundation:**
 
