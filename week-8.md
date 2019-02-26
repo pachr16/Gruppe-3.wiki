@@ -1,10 +1,10 @@
-## DAY: wensday
+## DAY: Wednesday
 ### Location: 
 - SDU
-### preparations:
+### Preparations:
 - None
-### resume:
-**- Initial planners**
+### Resume:
+**- Initial plans**
 - Game type: Simulation & Tower Defence
 ### Links:
 **- Project Foundation:**
